@@ -1,0 +1,66 @@
+[
+    {
+        "id": 1,
+        "name": "Story Book",
+        "title": "Lore, ipsum dolor sit amet consectetur adipisicing elit.",
+        "price": 0,
+        "category": "Free",
+        "image": "/bookcover.jpg"
+    },
+    {
+        "id": 2,
+        "name": "Sports Book",
+        "title": "Lore, ipsum dolor sit amet consectetur adipisicing elit.",
+        "price": 50,
+        "category": "Sports",
+        "image": "/bookcover.jpg"
+    },
+    {
+        "id": 3,
+        "name": "Comedy Book",
+        "title": "Lore, ipsum dolor sit amet consectetur adipisicing elit.",
+        "price": 20,
+        "category": "Entertainment",
+        "image": "/bookcover.jpg"
+    },
+    {
+        "id": 4,
+        "name": "Cooking Book",
+        "title": "Lore, ipsum dolor sit amet consectetur adipisicing elit.",
+        "price": 10,
+        "category": "Cooking",
+        "image": "/bookcover.jpg"
+    },
+    {
+        "id": 6,
+        "name": "Health Book",
+        "title": "Lore, ipsum dolor sit amet consectetur adipisicing elit.",
+        "price": 20,
+        "category": "Health",
+        "image": "/bookcover.jpg"
+    },
+    {
+        "id": 7,
+        "name": "Story Book",
+        "title": "Lore, ipsum dolor sit amet consectetur adipisicing elit.",
+        "price": 0,
+        "category": "Free",
+        "image": "/bookcover.jpg"
+    },
+    {
+        "id": 8,
+        "name": "Story Book",
+        "title": "Lore, ipsum dolor sit amet consectetur adipisicing elit.",
+        "price": 0,
+        "category": "Free",
+        "image": "/bookcover.jpg"
+    },
+    {
+        "id": 9,
+        "name": "Story Book",
+        "title": "Lore, ipsum dolor sit amet consectetur adipisicing elit.",
+        "price": 0,
+        "category": "Free",
+        "image": "/bookcover.jpg"
+    }
+]
